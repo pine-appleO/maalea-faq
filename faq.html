@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>よくあるご質問（FAQ）｜ハワイアンサロン MāAlea</title>
+  <meta name="description" content="ハワイアンサロン MāAleaのよくあるご質問。予約・キャンセル・お支払い・服装・駐車場・お子様連れについてまとめています。">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Schema.org FAQPage 構造化データ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "キャンセルや予約変更はいつまで可能ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "キャンセル料はいただいておりません。ご都合が悪くなった場合は、できるだけ前日までにご連絡をお願いいたします。体調不良や急なご事情による当日キャンセルはもちろん大丈夫ですので、無理をなさらずご連絡ください。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "支払い方法を教えてください。",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "現金のみのお取り扱いとなっております。恐れ入りますが、ご来店前にご準備をお願いいたします。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "どんな服装で行けばいいですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "普段着のままでお気軽にお越しください。施術の際は、こちらでご用意している紙ショーツにお着替えいただきます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "駐車場はありますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "はい、無料駐車場をご用意しております。普通車でも停めやすい広さですので、安心してお越しください。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "子どもを連れて行っても大丈夫ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "大変申し訳ございませんが、ゆったりとした癒しの時間をお過ごしいただくため、お子様連れでのご来店はご遠慮いただいております。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "女性専用ですが、男性の付き添いは可能ですか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "待合スペースのご用意はございません。付き添いの方は、お車でお待ちいただくことは可能です。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "生理中でも施術は受けられますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "体調が良ければ施術を受けていただけます。ご体調に合わせてご相談ください。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "妊娠中でも受けられますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "安定期（16週以降）に入られ、かかりつけ医の許可をいただいた方のみお受けいただけます。ご予約時にお知らせください。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "施術前に気をつけることはありますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "お食事は、施術の2〜3時間前までを目安に済ませていただくことをおすすめしております。満腹の状態ですと、うつ伏せの姿勢が苦しく感じる場合がございます。水分補給はいつも通りしていただいて大丈夫です。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "施術後に気をつけることはありますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "施術後は巡りが良くなっていますので、お水をいつもより少し多めに飲む・ゆっくり過ごす・長時間の飲酒や激しい運動はなるべく控えることで、お身体がよりリラックスしやすくなります。"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ─── リセット・ベース ─── */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg:          #F5F0EA;
+      --bg-dark:     #EDE8DF;
+      --bg-card:     #FDFAF7;
+      --bg-open:     #FBF6F0;
+      --accent:      #B5845A;
+      --accent-dark: #9A6E47;
+      --accent-light: #E8D5C0;
+      --blue:        #A8D4D8;
+      --blue-light:  #DCF0F2;
+      --text:        #3D2E22;
+      --text-mid:    #6B5344;
+      --text-light:  #9E8070;
+      --border:      #DDD4C6;
+      --border-open: #C9A882;
+      --serif-en:    'Cormorant Garamond', Georgia, serif;
+      --serif-ja:    'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--serif-ja);
+      font-weight: 300;
+      line-height: 1.9;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ─── 戻るリンク ─── */
+    .site-nav {
+      background-color: var(--bg-dark);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      text-align: center;
+    }
+
+    .site-nav a {
+      font-family: var(--serif-ja);
+      font-size: 0.78rem;
+      color: var(--text-light);
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      transition: color 0.2s;
+    }
+
+    .site-nav a:hover {
+      color: var(--accent);
+    }
+
+    .site-nav a::before {
+      content: '← ';
+    }
+
+    /* ─── ヘッダー ─── */
+    .page-header {
+      text-align: center;
+      padding: 72px 24px 56px;
+      background: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-header::before,
+    .page-header::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.18;
+    }
+
+    .page-header::before {
+      width: 320px;
+      height: 320px;
+      background: var(--blue);
+      top: -80px;
+      right: -60px;
+    }
+
+    .page-header::after {
+      width: 200px;
+      height: 200px;
+      background: var(--accent-light);
+      bottom: -40px;
+      left: -30px;
+    }
+
+    .header-en {
+      font-family: var(--serif-en);
+      font-size: clamp(3rem, 8vw, 5rem);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      line-height: 1;
+      margin-bottom: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-ja {
+      font-family: var(--serif-ja);
+      font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+      font-weight: 400;
+      color: var(--text-mid);
+      letter-spacing: 0.25em;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-divider {
+      width: 48px;
+      height: 1px;
+      background: var(--accent);
+      margin: 20px auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ─── メインコンテンツ ─── */
+    .main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    /* ─── カテゴリセクション ─── */
+    .faq-section {
+      margin-bottom: 56px;
+    }
+
+    .category-label {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .category-label .cat-num {
+      font-family: var(--serif-en);
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+    }
+
+    .category-label .cat-title {
+      font-size: 0.8rem;
+      font-weight: 400;
+      color: var(--text-mid);
+      letter-spacing: 0.2em;
+    }
+
+    .category-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* ─── アコーディオンアイテム ─── */
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      background-color: var(--bg-card);
+      overflow: hidden;
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+
+    .faq-item.is-open {
+      border-color: var(--border-open);
+      box-shadow: 0 2px 16px rgba(181, 132, 90, 0.1);
+    }
+
+    /* 質問ボタン */
+    .faq-question {
+      width: 100%;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 22px 24px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      font-family: var(--serif-ja);
+      font-weight: 400;
+      font-size: clamp(0.88rem, 2.2vw, 0.95rem);
+      color: var(--text);
+      line-height: 1.7;
+      letter-spacing: 0.04em;
+      transition: background-color 0.2s;
+    }
+
+    .faq-question:hover {
+      background-color: var(--bg-open);
+    }
+
+    .faq-item.is-open .faq-question {
+      background-color: var(--bg-open);
+    }
+
+    .q-badge {
+      flex-shrink: 0;
+      font-family: var(--serif-en);
+      font-size: 1rem;
+      font-style: italic;
+      font-weight: 500;
+      color: var(--accent);
+      line-height: 1.5;
+      padding-top: 2px;
+    }
+
+    .q-text {
+      flex: 1;
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+      transition: background-color 0.25s, border-color 0.25s, transform 0.3s;
+    }
+
+    .faq-icon::before,
+    .faq-icon::after {
+      content: '';
+      position: absolute;
+      background-color: var(--accent);
+      border-radius: 2px;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+
+    .faq-icon::before {
+      width: 9px;
+      height: 1px;
+    }
+
+    .faq-icon::after {
+      width: 1px;
+      height: 9px;
+    }
+
+    .faq-item.is-open .faq-icon {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .faq-item.is-open .faq-icon::before {
+      background-color: white;
+    }
+
+    .faq-item.is-open .faq-icon::after {
+      background-color: white;
+      transform: rotate(90deg);
+      opacity: 0;
+    }
+
+    /* 回答パネル */
+    .faq-answer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease;
+    }
+
+    .faq-item.is-open .faq-answer {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer-content {
+      display: flex;
+      gap: 14px;
+      padding: 0 24px 24px;
+      border-top: 1px solid transparent;
+      transition: border-color 0.25s;
+    }
+
+    .faq-item.is-open .faq-answer-content {
+      border-top-color: var(--border);
+      padding-top: 20px;
+    }
+
+    .a-badge {
+      flex-shrink: 0;
+      font-family: var(--serif-en);
+      font-size: 1rem;
+      font-style: italic;
+      font-weight: 500;
+      color: var(--blue);
+      line-height: 1.5;
+      padding-top: 2px;
+    }
+
+    .a-text {
+      flex: 1;
+      font-size: clamp(0.85rem, 2vw, 0.92rem);
+      color: var(--text-mid);
+      line-height: 1.9;
+      letter-spacing: 0.03em;
+    }
+
+    /* ─── CTA セクション ─── */
+    .cta-section {
+      background-color: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      text-align: center;
+      padding: 52px 32px;
+      margin-top: 64px;
+    }
+
+    .cta-deco {
+      font-family: var(--serif-en);
+      font-size: 1.6rem;
+      font-style: italic;
+      color: var(--accent-light);
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+    }
+
+    .cta-title {
+      font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+      font-weight: 400;
+      color: var(--text);
+      letter-spacing: 0.15em;
+      margin-bottom: 8px;
+    }
+
+    .cta-sub {
+      font-size: 0.82rem;
+      color: var(--text-light);
+      letter-spacing: 0.08em;
+      margin-bottom: 32px;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--accent);
+      color: white;
+      text-decoration: none;
+      font-family: var(--serif-ja);
+      font-size: 0.92rem;
+      font-weight: 400;
+      letter-spacing: 0.15em;
+      padding: 16px 40px;
+      border-radius: 40px;
+      transition: background-color 0.25s, transform 0.2s, box-shadow 0.25s;
+      box-shadow: 0 4px 20px rgba(181, 132, 90, 0.28);
+    }
+
+    .cta-btn:hover {
+      background-color: var(--accent-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(181, 132, 90, 0.38);
+    }
+
+    .cta-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: white;
+      flex-shrink: 0;
+    }
+
+    /* ─── フッター ─── */
+    .page-footer {
+      text-align: center;
+      padding: 32px 24px 40px;
+      font-size: 0.75rem;
+      color: var(--text-light);
+      letter-spacing: 0.08em;
+      border-top: 1px solid var(--border);
+    }
+
+    .page-footer a {
+      color: var(--text-light);
+      text-decoration: none;
+    }
+
+    .page-footer a:hover {
+      color: var(--accent);
+    }
+
+    /* ─── レスポンシブ ─── */
+    @media (max-width: 600px) {
+      .page-header {
+        padding: 52px 20px 44px;
+      }
+
+      .main {
+        padding: 0 16px 64px;
+      }
+
+      .faq-question {
+        padding: 18px 18px;
+        gap: 10px;
+      }
+
+      .faq-answer-content {
+        padding: 0 18px 20px;
+        gap: 10px;
+      }
+
+      .faq-item.is-open .faq-answer-content {
+        padding-top: 16px;
+      }
+
+      .cta-section {
+        padding: 40px 20px;
+      }
+
+      .cta-btn {
+        padding: 15px 28px;
+        font-size: 0.88rem;
+      }
+    }
+
+    /* ─── フォーカス・アクセシビリティ ─── */
+    .faq-question:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- サイトへ戻るリンク -->
+  <nav class="site-nav">
+    <a href="https://maalealomilomi.my.canva.site" target="_blank" rel="noopener">
+      MāAlea ハワイアンサロン サイトへ戻る
+    </a>
+  </nav>
+
+  <!-- ページヘッダー -->
+  <header class="page-header">
+    <p class="header-en">FAQ</p>
+    <div class="header-divider"></div>
+    <p class="header-ja">よくあるご質問</p>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="main">
+
+    <!-- カテゴリ1：ご予約・キャンセルについて -->
+    <section class="faq-section" aria-labelledby="cat1">
+      <div class="category-label">
+        <span class="cat-num">01.</span>
+        <span class="cat-title" id="cat1">ご予約・キャンセルについて</span>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">キャンセルや予約変更はいつまで可能ですか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">キャンセル料はいただいておりません。ご都合が悪くなった場合は、できるだけ前日までにご連絡をお願いいたします。体調不良や急なご事情による当日キャンセルはもちろん大丈夫ですので、無理をなさらずご連絡ください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- カテゴリ2：お支払いについて -->
+    <section class="faq-section" aria-labelledby="cat2">
+      <div class="category-label">
+        <span class="cat-num">02.</span>
+        <span class="cat-title" id="cat2">お支払いについて</span>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">支払い方法を教えてください。</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">現金のみのお取り扱いとなっております。恐れ入りますが、ご来店前にご準備をお願いいたします。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- カテゴリ3：ご来店について -->
+    <section class="faq-section" aria-labelledby="cat3">
+      <div class="category-label">
+        <span class="cat-num">03.</span>
+        <span class="cat-title" id="cat3">ご来店について</span>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">どんな服装で行けばいいですか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">普段着のままでお気軽にお越しください。施術の際は、こちらでご用意している紙ショーツにお着替えいただきます。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">駐車場はありますか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">はい、無料駐車場をご用意しております。普通車でも停めやすい広さですので、安心してお越しください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">子どもを連れて行っても大丈夫ですか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">大変申し訳ございませんが、ゆったりとした癒しの時間をお過ごしいただくため、お子様連れでのご来店はご遠慮いただいております。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">女性専用ですが、男性の付き添いは可能ですか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">待合スペースのご用意はございません。付き添いの方は、お車でお待ちいただくことは可能です。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- カテゴリ4：施術について -->
+    <section class="faq-section" aria-labelledby="cat4">
+      <div class="category-label">
+        <span class="cat-num">04.</span>
+        <span class="cat-title" id="cat4">施術について</span>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">生理中でも施術は受けられますか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">体調が良ければ施術を受けていただけます。ご体調に合わせてご相談ください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">妊娠中でも受けられますか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">安定期（16週以降）に入られ、かかりつけ医の許可をいただいた方のみお受けいただけます。ご予約時にお知らせください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- カテゴリ5：施術前後の注意事項 -->
+    <section class="faq-section" aria-labelledby="cat5">
+      <div class="category-label">
+        <span class="cat-num">05.</span>
+        <span class="cat-title" id="cat5">施術前後の注意事項</span>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">施術前に気をつけることはありますか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">お食事は、施術の2〜3時間前までを目安に済ませていただくことをおすすめしております。満腹の状態ですと、うつ伏せの姿勢が苦しく感じる場合がございます。水分補給はいつも通りしていただいて大丈夫です。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span class="q-badge">Q.</span>
+          <span class="q-text">施術後に気をつけることはありますか？</span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">
+            <div class="faq-answer-content">
+              <span class="a-badge">A.</span>
+              <p class="a-text">施術後は巡りが良くなっていますので、お水をいつもより少し多めに飲む・ゆっくり過ごす・長時間の飲酒や激しい運動はなるべく控えることで、お身体がよりリラックスしやすくなります。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta-section">
+      <p class="cta-deco">Contact</p>
+      <p class="cta-title">ご不明な点はLINEからお気軽にどうぞ</p>
+      <p class="cta-sub">お気軽にメッセージをお送りください</p>
+      <a class="cta-btn" href="https://lin.ee/03tV1qw" target="_blank" rel="noopener">
+        <!-- LINEアイコン（SVG） -->
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 5.95 2 10.8c0 3.23 2.07 6.07 5.18 7.73-.07.27-.46 1.72-.53 1.97-.08.31.12.31.25.22.1-.07 1.61-1.09 2.27-1.54.27.04.55.06.83.06 5.52 0 10-3.95 10-8.8C20 5.95 17.52 2 12 2z"/>
+        </svg>
+        LINEで問い合わせる
+      </a>
+    </div>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="page-footer">
+    <p>&copy; MāAlea ハワイアンサロン ｜ 千葉県袖ケ浦市</p>
+    <p style="margin-top:6px;">
+      <a href="https://maalealomilomi.my.canva.site" target="_blank" rel="noopener">
+        サロントップへ戻る
+      </a>
+    </p>
+  </footer>
+
+  <!-- アコーディオン JavaScript -->
+  <script>
+    (function () {
+      const items = document.querySelectorAll('.faq-item');
+
+      items.forEach(function (item) {
+        const btn = item.querySelector('.faq-question');
+
+        btn.addEventListener('click', function () {
+          const isOpen = item.classList.contains('is-open');
+
+          // 他を閉じる（同一カテゴリ内のみ閉じたい場合は section で絞る）
+          // 今回はすべて閉じる仕様
+          items.forEach(function (other) {
+            if (other !== item) {
+              other.classList.remove('is-open');
+              other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+            }
+          });
+
+          // 自分をトグル
+          if (isOpen) {
+            item.classList.remove('is-open');
+            btn.setAttribute('aria-expanded', 'false');
+          } else {
+            item.classList.add('is-open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
